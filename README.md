@@ -8,7 +8,7 @@ An interactive Power BI dashboard that shows revenue, cost of goods sold (COGS) 
 
 ## 📊 Dashboard Preview
 
-![Revenue & Profitability Dashboard](images/dashboard-preview.png)
+![Revenue & Profitability Dashboard](images/dashboard.png)
 
 The dashboard is a single page, **COGS, Revenue & Profit Overview**. Four slicers (Year, Product, Country and Segment) filter every visual, so stakeholders can explore performance without touching the data.
 
@@ -146,7 +146,7 @@ revenue-profitability-dashboard-powerbi/
 ├──revenue-profitability-dashboard.pbix    # Final report: data model, DAX, visuals
 ├── raw-data.xlsx                          # Source data (financials table)
 ├── images/
-│   └── dashboard-preview.png              # Dashboard screenshot used in this README
+│   └── dashboard.png                       # Dashboard screenshot used in this README
 └── README.md
 ```
 
