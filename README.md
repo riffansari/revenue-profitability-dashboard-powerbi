@@ -1,4 +1,4 @@
-# 💰 Revenue & Profitability Dashboard (Power BI)
+# Revenue & Profitability Dashboard - Power BI
 
 An interactive Power BI dashboard that shows revenue, cost of goods sold (COGS) and profit in one view, so a business can see where it makes money and where it does not.
 
